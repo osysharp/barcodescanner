@@ -49,7 +49,7 @@ per cause, such as a camera the person did not allow.
 
 | file | what it is |
 |---|---|
-| `scan.osy` | the `control BarcodeScanner` declaration — props, events, chunks, probe |
+| `BarcodeScanner.osy` | the `control BarcodeScanner` declaration — props, events, chunks, probe |
 | `scan.ts` → `scan.js` | the shim (3 KB): the camera, the frame loop, the decoder handshake |
 | `zxing-core.js` | chunk **Core** — [zxing-wasm](https://github.com/Sec-ant/zxing-wasm)'s Emscripten glue, 37 KB |
 | `zxing-reader.wasm` | chunk **Wasm** — ZXing's C++ decoder compiled to WebAssembly, 1.07 MB |
@@ -129,7 +129,7 @@ Taken from this package's own tests, which compile and run on every release, and
 ```osy
 // ⚠ This example DECLARES the control inline, because a documentation example compiles on its own with no manifest
 // to carry a `use`. In your app you write `use Osysharp.BarcodeScanner@1;` instead and delete this block — the declaration
-// arrives with the kit. What follows is `scan.osy`, trimmed to what this page uses.
+// arrives with the kit. What follows is `BarcodeScanner.osy`, trimmed to what this page uses.
 control BarcodeScanner {
   contractVersion "1.1"
   participation headless
